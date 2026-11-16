@@ -1,0 +1,75 @@
+name: 🐛 Bug Report
+description: Report an issue or unexpected behavior in the Omnesight Go SDK
+title: "[BUG]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report an issue! Please fill out the form below.
+  - type: dropdown
+    id: component
+    attributes:
+      label: SDK Component
+      description: Which part of the SDK is affected?
+      options:
+        - "Omnesight Client / API Connection"
+        - "Scientific Engines (Hackmalim / Sandalfon)"
+        - "Telemetry Ingestion (SCADA, IoT)"
+        - "ERP & Financial Reconciliation"
+        - "Supervised Action Protocol (SAP) / Firewall"
+        - "Sandbox Mode"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SDK Version
+      description: "Check your go.mod or run: go list -m github.com/Omnesight/omnesight-go"
+      placeholder: "e.g. v1.2.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS version and Go version
+      placeholder: "e.g. macOS Sonoma 14.5 / Go 1.23.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Bug
+      description: A clear and concise description of what the bug is.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal Reproduction Steps
+      description: Provide a minimal, reproducible code snippet.
+      placeholder: |
+        ```go
+        client := omnesight.NewClient("test")
+        // Trigger bug here
+        ```
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error Output & Stack Trace
+      render: shell
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - "Low: Minor cosmetic or non-blocking inconvenience"
+        - "Medium: Feature impaired but workaround available"
+        - "High: Critical workflow broken, blocking execution"
+        - "Blocker: Data integrity risk or system crash"
+    validations:
+      required: true

@@ -1,0 +1,30 @@
+name: 🚀 Feature Request
+description: Suggest an idea or enhancement for the Omnesight Go SDK
+title: "[FEAT]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We welcome feature requests! Please describe the use case and expected benefit.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Is your feature request related to a problem?
+      description: A clear and concise description of the limitation.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Describe the Solution You'd Like
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Describe Alternatives You've Considered
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
