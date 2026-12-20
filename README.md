@@ -190,6 +190,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and contribution gu
 
 See [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
 
+## AI Coding Agent Skill (`SKILL.md`)
+
+Integrating with Claude Code, Codex, Cursor, or Antigravity? Load [`SKILL.md`](SKILL.md) directly or install via:
+
+```bash
+npx skills add Omnesight/omnesight-go
+```
+
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE) for details.
